@@ -35,6 +35,7 @@ python render_compare.py path/to out
     {"type": "image", "mime_type": "image/png", "data": "<图片 base64>"},
     {"type": "text", "text": "Convert this image into a faithful, editable layered SVG."}
   ],
+  "response_modalities": ["text", "image"],
   "generation_config": {
     "image_config": {"task": "svg_layering"},
     "thinking_level": "medium"
